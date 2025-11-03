@@ -1,0 +1,12 @@
+.header{
+    background-image: url("images/3-fruit.jpg");
+    height: 300px;
+}
+
+.site-id{
+    text-align: center;
+    background-color:rgb(250, 235, 215, 50%);
+    border-top: 4px solid black;
+    padding: 20px;
+    margin: 0;
+}
